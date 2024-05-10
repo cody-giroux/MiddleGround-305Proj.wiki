@@ -1,1 +1,1 @@
-Hello and welcome to the MiddleGround wiki!
+# Hello and welcome to the MiddleGround wiki!
