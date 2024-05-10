@@ -1,1 +1,1 @@
-Welcome to the MiddleGround-305Proj wiki!
+Hello and welcome to the MiddleGround wiki!
