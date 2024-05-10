@@ -1,0 +1,4 @@
+|Code|Explanation|
+|-|-|
+|![](https://github.com/cody-giroux/MiddleGround-305Proj/blob/3d7fa75d7fed75b6a4168b760b80275eedce103d/samples/Screenshot%202024-05-10%20045145.png)|Contains code that checks if a username exists by iterating through properties of different UID's in our firebase realtime database. The other function displayed is able to get coordinates stored under a specific UID and return those as a json object|
+|![](https://github.com/cody-giroux/MiddleGround-305Proj/blob/3d7fa75d7fed75b6a4168b760b80275eedce103d/samples/Screenshot%202024-05-10%20045225.png)|Contains all the calculations required in order to calculate the midpoint between two locations. Regards conversion of degreed to radians and vice versa, and Cartesian Coordinates. These Cartesian Coordinates can then be converted to latitude and longitude again. Exports a json object containing those values again as the middlepoint set of coords|
