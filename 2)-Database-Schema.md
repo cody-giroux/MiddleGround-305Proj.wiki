@@ -1,4 +1,3 @@
-# 2. Database Schema:
 ```
 {
   "unique_user_id": {
